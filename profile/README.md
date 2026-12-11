@@ -1,4 +1,4 @@
-![Versent GitHub Banner](assets/images/github-banner.jpg)
+![Versent GitHub Banner](/assets/images/github-banner.jpg)
 
 ## Hello Future.
 
