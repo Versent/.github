@@ -1,4 +1,4 @@
-![Versent GitHub Banner](/assets/images/github-banner.jpg)
+![Versent. Hello Future.](assets/images/github-banner.jpg)
 
 ## Hello Future.
 
@@ -14,12 +14,16 @@ Issues and pull requests are welcome. Check each repo's README for how to contri
 
 ## How we work
 
+![Done Done](assets/images/principle-done-done.png) ![Own It](assets/images/principle-own-it.png) ![Craft Tomorrow, Today](assets/images/principle-craft-tomorrow-today.png) ![Tech with Heart](assets/images/principle-tech-with-heart.png)
+
 - **Done Done:** customer outcomes drive our decisions.
 - **Own It:** we do what we say we'll do, and we're open about it.
 - **Craft Tomorrow, Today:** deep technical expertise, always improving.
 - **Tech with Heart:** people and wellbeing come first.
 
 ## Join the team
+
+![The future is built by the teams behind it. Be one of them.](assets/images/github-people-banner.png)
 
 We're always looking for engineers who love their craft.
 
