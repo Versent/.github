@@ -14,7 +14,7 @@ Issues and pull requests are welcome. Check each repo's README for how to contri
 
 ## How we work
 
-![Done Done](/assets/images/principle-done-done.png) ![Own It](/assets/images/principle-own-it.png) ![Craft Tomorrow, Today](/assets/images/principle-craft-tomorrow-today.png) ![Tech with Heart](/assets/images/principle-tech-with-heart.png)
+![Done Done](/assets/images/Core-Principles-white_Done%20Done.png) ![Own It](/assets/images/Core-Principles-white_Own%20It.png) ![Craft Tomorrow, Today](/assets/images/Core-Principles-white_Craft%20Tomorrow%20Today.png) ![Tech with Heart](/assets/images/Core-Principles-white_Tech%20With%20Heart.png)
 
 - **Done Done:** customer outcomes drive our decisions.
 - **Own It:** we do what we say we'll do, and we're open about it.
@@ -23,7 +23,7 @@ Issues and pull requests are welcome. Check each repo's README for how to contri
 
 ## Join the team
 
-![The future is built by the teams behind it. Be one of them.](/assets/images/github-people-banner.png)
+![The future is built by the teams behind it. Be one of them.](/assets/images/github-people-banner-2.png)
 
 We're always looking for engineers who love their craft.
 
