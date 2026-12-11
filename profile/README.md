@@ -1,4 +1,4 @@
-<img alt="Versent. Hello Future." src="assets/images/versent_github_banner.png" width="100%">
+![Versent GitHub Banner](assets/images/versent_github_banner.png)
 
 ## Hello Future.
 
